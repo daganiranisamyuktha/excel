@@ -1,0 +1,101 @@
+issue_id,application,incident_description,work_notes,closed_notes,reported_by,reported_date,resolution_date
+3001,SAP ERP,SAP ERP - Missing invoice data in daily batch job,Initial triage completed. Logs collected from batch processing.,Resolved after batch job configuration fix.,John Smith,1/1/2024,1/3/2024
+3002,SAP ERP,SAP ERP - User cannot access T-code VF01,Checked user roles and authorizations. Assigned missing role SAP_SD.,User confirmed VF01 is accessible now.,Sarah Johnson,1/2/2024,1/4/2024
+3003,SAP ERP,SAP ERP - System slowdown during peak hours,"Monitored system performance, found high memory usage.",Optimized memory settings. Performance stabilized.,Mark Davis,1/3/2024,1/5/2024
+3004,SAP ERP,SAP ERP - Spool error when printing invoices,Analyzed spool requests. Cleared spool buffers.,User can now print invoices successfully.,Emily Brown,1/4/2024,1/6/2024
+3005,SAP ERP,SAP ERP - Payment run failing in F110,Identified missing bank configuration. Updated config table.,Payment run executed without errors.,Tom Wilson,1/5/2024,1/7/2024
+3006,SAP ERP,SAP ERP - Transport request not moving to QA,Checked transport logs. Missing import permission for user.,"Granted permission, transport successful.",Linda Miller,1/6/2024,1/8/2024
+3007,SAP ERP,SAP ERP - Short dump in ST22 referencing Z-custom code,Debugged custom code. Added null checks in user exit.,Short dumps no longer observed.,David Lee,1/7/2024,1/9/2024
+3008,SAP ERP,SAP ERP - Incorrect posting in GL accounts,Reviewed financial postings. Found mapping issue in cost center.,"Corrected cost center mapping, postings now correct.",Karen Young,1/8/2024,1/10/2024
+3009,SAP ERP,SAP ERP - IDoc stuck in 51 status,"Analyzed IDoc logs, locked by background job conflict.","Restarted job, IDocs processed successfully.",Daniel Wright,1/9/2024,1/11/2024
+3010,SAP ERP,SAP ERP - Lock entry not released in SM12,Found locked record after user session crash.,Manually released lock entry; normal processing resumed.,Susan Hall,1/10/2024,1/12/2024
+3011,SAP ERP,SAP ERP - Pricing condition not updated,Checked condition records. Validity period was expired.,Extended validity period. Pricing updates functioning.,John Smith,1/1/2024,1/3/2024
+3012,SAP ERP,SAP ERP - Security patch installation failed,Ran SPAM logs. Found missing prerequisite patch.,Installed prerequisite. Patch installation successful.,Sarah Johnson,1/2/2024,1/4/2024
+3013,SAP ERP,SAP ERP - Background job cancelled due to spool overflow,Increased spool retention limit. Re-ran job.,Job completed with no overflow error.,Mark Davis,1/3/2024,1/5/2024
+3014,SAP ERP,SAP ERP - Slow response in transaction ME21N,Analyzed performance trace. Optimized index on purchase tables.,Transaction speed improved significantly.,Emily Brown,1/4/2024,1/6/2024
+3015,SAP ERP,SAP ERP - Data mismatch between ECC and BW,Compared ECC and BW extract logs. Issue in transformation mapping.,Fixed mapping rules. Data now consistent.,Tom Wilson,1/5/2024,1/7/2024
+3016,SAP ERP,SAP ERP - Stuck batch input session in SM35,Session locked by previous run. Killed locked session.,Batch input process completed successfully.,Linda Miller,1/6/2024,1/8/2024
+3017,SAP ERP,SAP ERP - Error in vendor master update (FK02),Discovered missing mandatory fields in user input.,Provided correct fields. Update saved properly.,David Lee,1/7/2024,1/9/2024
+3018,SAP ERP,SAP ERP - Workflow stuck in event queue,Checked SWEL logs. Missing event linkage configuration.,Configured event linkage. Workflow processed correctly.,Karen Young,1/8/2024,1/10/2024
+3019,SAP ERP,SAP ERP - ABAP program runtime error at FORM routine,Inserted error handling in the routine code.,No further runtime errors encountered.,Daniel Wright,1/9/2024,1/11/2024
+3020,SAP ERP,SAP ERP - User locked out after repeated failed login attempts,Verified user logon attempts. Reset password.,User regained access with new credentials.,Susan Hall,1/10/2024,1/12/2024
+3021,SAP ERP,SAP ERP - Duplicate Sales Order creation in VA01,Investigated user procedure. Found manual repetition of entry.,Provided user training and implemented unique check.,John Smith,1/1/2024,1/3/2024
+3022,SAP ERP,SAP ERP - Database table missing newly added field,Transport request not imported to production properly.,Re-imported transport. Field now visible.,Sarah Johnson,1/2/2024,1/4/2024
+3023,SAP ERP,SAP ERP - Email output not triggering in output determination,Checked condition records in NACE configuration.,Updated condition record. Email output triggers as expected.,Mark Davis,1/3/2024,1/5/2024
+3024,SAP ERP,SAP ERP - Automatic batch split not happening in delivery,Examined batch determination settings. Missing selection criteria.,Updated batch strategy. Automatic split now works.,Emily Brown,1/4/2024,1/6/2024
+3025,SAP ERP,SAP ERP - Error in external system integration via RFC,Logs showed RFC destination locked due to invalid credentials.,Updated credentials. RFC calls are now successful.,Tom Wilson,1/5/2024,1/7/2024
+3026,SAP HANA,SAP HANA - Long-running query on large table,Analyzed execution plan. Created new index to optimize query.,Query times improved from 5m to 30s.,Linda Miller,1/6/2024,1/8/2024
+3027,SAP HANA,SAP HANA - Out of memory error in calculation view,Checked memory usage in Studio. Increased memory allocation.,Calculation view executes without error now.,David Lee,1/7/2024,1/9/2024
+3028,SAP HANA,SAP HANA - User cannot connect to HANA instance via JDBC,Reviewed firewall logs. Port 30015 was blocked.,Opened port. User connected successfully.,Karen Young,1/8/2024,1/10/2024
+3029,SAP HANA,SAP HANA - Column store error with invalid data type,Found mismatch in data type definitions in modeler.,Corrected data types. Error no longer appears.,Daniel Wright,1/9/2024,1/11/2024
+3030,SAP HANA,SAP HANA - Backup failed due to insufficient disk space,Allocated additional disk space and restarted backup.,Backup completed successfully.,Susan Hall,1/10/2024,1/12/2024
+3031,SAP HANA,SAP HANA - Tenant database not starting,Checked system logs. Found a corrupt row in startup configuration.,Repaired config. Tenant started without issues.,John Smith,1/1/2024,1/3/2024
+3032,SAP HANA,SAP HANA - Performance degradation after patch upgrade,Examined newly introduced plan cache changes.,Rolled back problematic patch. Performance recovered.,Sarah Johnson,1/2/2024,1/4/2024
+3033,SAP HANA,SAP HANA - XS Engine service not available,"Restarted XS services, discovered memory leak in custom XS job.",Terminated job. XS Engine service stable.,Mark Davis,1/3/2024,1/5/2024
+3034,SAP HANA,SAP HANA - Memory dump on trigger-based replication,"Analyzed replication logs, triggered by infinite loop in procedure.",Refined trigger logic. Memory dumps stopped.,Emily Brown,1/4/2024,1/6/2024
+3035,SAP HANA,SAP HANA - Stuck delta merge in column store,Forced manual delta merge. Rebuild column store indexes.,Merge completed. Query performance improved.,Tom Wilson,1/5/2024,1/7/2024
+3036,SAP HANA,SAP HANA - User role assignment missing for developer,Compared role assignment with standard developer profile.,Assigned missing roles. Developer can proceed.,Linda Miller,1/6/2024,1/8/2024
+3037,SAP HANA,SAP HANA - Attribute view activation error,Checked attribute view dependencies. Missing table reference.,"Added reference, activation successful.",David Lee,1/7/2024,1/9/2024
+3038,SAP HANA,SAP HANA - Node failover not triggered,Failover threshold incorrectly set in system replication settings.,Adjusted threshold. Failover tested successfully.,Karen Young,1/8/2024,1/10/2024
+3039,SAP HANA,SAP HANA - CPU spikes in index server,Monitored threads. Found rogue custom function chewing CPU.,Optimized function. CPU usage normalized.,Daniel Wright,1/9/2024,1/11/2024
+3040,SAP HANA,SAP HANA - Table partitioning needed for large dataset,Partitioned table by region. Reduced query runtime.,Queries now completing within acceptable time.,Susan Hall,1/10/2024,1/12/2024
+3041,SAP HANA,SAP HANA - Corrupted data file in data volume,Restored data file from last backup. Checked file integrity.,Data volume validated with no further corruption.,John Smith,1/1/2024,1/3/2024
+3042,SAP HANA,SAP HANA - Calculation view returns inconsistent results,Traced data lineage. Found join mismatch in modeling logic.,Corrected join. Results are now consistent.,Sarah Johnson,1/2/2024,1/4/2024
+3043,SAP HANA,SAP HANA - Locked user after too many password attempts,Reset user account and updated password policy.,User successfully logged in with new password.,Mark Davis,1/3/2024,1/5/2024
+3044,SAP HANA,SAP HANA - Inaccurate memory usage displayed in HANA Studio,Noticed mismatch in memory management services.,Rebooted system. Memory usage stats are correct now.,Emily Brown,1/4/2024,1/6/2024
+3045,SAP HANA,SAP HANA - Outdated statistics on large fact table,Scheduled a fresh update of table statistics.,Performance improved after statistics refresh.,Tom Wilson,1/5/2024,1/7/2024
+3046,SAP HANA,SAP HANA - Data provisioning agent not syncing with SLT,Checked DP agent logs. SSL certificate expired.,Renewed certificate. Sync resumed normally.,Linda Miller,1/6/2024,1/8/2024
+3047,SAP HANA,SAP HANA - Calculation job error due to insufficient privileges,Granted user calc_admin role temporarily.,Job ran successfully; privileges revoked post-run.,David Lee,1/7/2024,1/9/2024
+3048,SAP HANA,SAP HANA - Alert 116 (Disk usage) triggered repeatedly,Identified old trace files not archived.,Cleaned up old traces. Alert 116 no longer triggered.,Karen Young,1/8/2024,1/10/2024
+3049,SAP HANA,SAP HANA - Inconsistent row store data in replication scenario,Identified mismatch in replication settings for row store tables.,Reconfigured replication parameters. Data consistent now.,Daniel Wright,1/9/2024,1/11/2024
+3050,SAP HANA,SAP HANA - Database connection error in SAP Cloud Connector,Found expired trust store certificate on connector.,Updated certificate. Connection re-established.,Susan Hall,1/10/2024,1/12/2024
+3051,PowerInsight,PowerInsight - Dashboard fails to refresh for sales data,Checked data source credentials. Found expired token.,Refreshed token. Dashboard now updates correctly.,John Smith,1/1/2024,1/3/2024
+3052,PowerInsight,PowerInsight - Slow loading visuals on executive report,Examined DAX queries. Reduced complexity with summarized columns.,Visuals load within acceptable time now.,Sarah Johnson,1/2/2024,1/4/2024
+3053,PowerInsight,PowerInsight - Gateway connection error to on-prem database,Identified gateway service offline. Restarted service.,Connection re-established; refresh successful.,Mark Davis,1/3/2024,1/5/2024
+3054,PowerInsight,PowerInsight - Data import fails with time-out error,Set incremental refresh. Reduced dataset size for import.,Import now completes without time-out.,Emily Brown,1/4/2024,1/6/2024
+3055,PowerInsight,PowerInsight - Broken drill-through link in retail dashboard,Incorrect link configuration in visual filter.,Fixed filter context. Drill-through restored.,Tom Wilson,1/5/2024,1/7/2024
+3056,PowerInsight,PowerInsight - Missing currency conversion in financial report,Added currency conversion table to data model.,Report calculations now match finance records.,Linda Miller,1/6/2024,1/8/2024
+4001,PowerInsight,PowerInsight - Scheduled refresh not running,Investigated scheduling settings in PowerInsight admin. Found disabled schedule.,Enabled schedule. Refresh runs on time now.,David Lee,1/7/2024,1/9/2024
+4002,PowerInsight,PowerInsight - Blank page after publishing new report,Conflict with older version still in cache.,Cleared cache. Report displays correctly.,Karen Young,1/8/2024,1/10/2024
+4003,PowerInsight,PowerInsight - Access denied for new user,User lacked required workspace permissions.,Granted access in workspace settings. User can view reports.,Daniel Wright,1/9/2024,1/11/2024
+4004,PowerInsight,PowerInsight - Visual incorrectly shows negative values,Detected sign inversion in custom measure expression.,Corrected measure. Values display properly.,Susan Hall,1/10/2024,1/12/2024
+4005,PowerInsight,PowerInsight - Error loading embedded report in SharePoint,Checked embed token. Token was expired.,Generated new embed token. Report loads successfully.,John Smith,1/1/2024,1/3/2024
+4006,PowerInsight,PowerInsight - KPI tiles not updating in real-time,Real-time dataset not set up properly.,Enabled push dataset. Tiles now refresh in real-time.,Sarah Johnson,1/2/2024,1/4/2024
+4007,PowerInsight,PowerInsight - Corrupt .pbix file on upload,File exceeded row-level security configuration size.,Split model into smaller datasets. Upload succeeded.,Mark Davis,1/3/2024,1/5/2024
+4008,PowerInsight,PowerInsight - App workspace rename caused broken links,All internal links referencing old workspace name failed.,Updated references and republished. Links functional again.,Emily Brown,1/4/2024,1/6/2024
+4009,PowerInsight,PowerInsight - Dashboard not displaying filters,Filter pane turned off in report settings.,Enabled filter pane in the report. Filters visible now.,Tom Wilson,1/5/2024,1/7/2024
+4010,PowerInsight,PowerInsight - Outdated dataset credentials blocking refresh,Creds stored with older password. Authentication failing.,Updated dataset credentials. Refresh runs again.,Linda Miller,1/6/2024,1/8/2024
+4011,PowerInsight,PowerInsight - Conflict between two published versions of the same report,Identified duplicate dataset IDs in workspace.,Removed older dataset. Single version remains active.,David Lee,1/7/2024,1/9/2024
+4012,PowerInsight,PowerInsight - Unreadable DAX expression in measure,Syntax error found in measure. Missing closing parenthesis.,Fixed syntax. Measure now calculates without error.,Karen Young,1/8/2024,1/10/2024
+4013,PowerInsight,PowerInsight - Row-level security not applied to specific user group,Group membership not synced with directory service.,Updated group info. Row-level security works correctly.,Daniel Wright,1/9/2024,1/11/2024
+4014,PowerInsight,PowerInsight - Dynamic visuals not responding to slicers,Incorrect relationships in data model.,Re-linked tables. Slicers filter visuals correctly.,Susan Hall,1/10/2024,1/12/2024
+4015,PowerInsight,PowerInsight - PDF export failing for large report,Report exceeded memory limit during export.,Enabled paginated report feature. Export successful.,John Smith,1/1/2024,1/3/2024
+4016,PowerInsight,PowerInsight - Incorrect totals in matrix visual,Issue with the summarization method in measure.,Changed measure to SUMX. Totals match detail rows.,Sarah Johnson,1/2/2024,1/4/2024
+4017,PowerInsight,PowerInsight - Unexpected data duplication in combined dataset,Found cross-join duplication in M query steps.,Refined join conditions. Data duplication resolved.,Mark Davis,1/3/2024,1/5/2024
+4018,PowerInsight,PowerInsight - Report visuals greyed out in older browser,Browser not supported for latest visuals.,Instructed user to upgrade browser. Visuals render properly.,Emily Brown,1/4/2024,1/6/2024
+4019,PowerInsight,PowerInsight - Trouble adding custom visuals from marketplace,Marketplace connectivity blocked by company firewall.,Whitelisted marketplace URL. Custom visuals installed successfully.,Tom Wilson,1/5/2024,1/7/2024
+4020,TransFlow,TransFlow - Payment transaction stuck in processing status,Checked transaction logs. Found unhandled error from payment gateway.,Handled error condition. Transaction completes normally.,Linda Miller,1/6/2024,1/8/2024
+4021,TransFlow,TransFlow - User session timeout too short,Default session policy set to 5 minutes.,Extended to 30 minutes. Users can now work without frequent logouts.,David Lee,1/7/2024,1/9/2024
+4022,TransFlow,TransFlow - Unable to finalize order due to inventory mismatch,Inventory API call returned partial data.,Refreshed inventory service. Order finalized successfully.,Karen Young,1/8/2024,1/10/2024
+4023,TransFlow,TransFlow - Duplicate entries in order history,Concurrency issue in database write operation.,Implemented row-level locking. Duplicates no longer created.,Daniel Wright,1/9/2024,1/11/2024
+4024,TransFlow,TransFlow - Missing transaction records after batch sync,Scheduled job was disabled after recent update.,Re-enabled job. Missing transactions synced correctly.,Susan Hall,1/10/2024,1/12/2024
+4025,TransFlow,TransFlow - 500 internal server error on customer lookup,Debugged code. Null pointer in customer object mapping.,Added null checks. Error resolved.,John Smith,1/1/2024,1/3/2024
+4026,TransFlow,TransFlow - API rate limit exceeded from external service,Found automated script hammering API endpoints.,Throttled script usage. Requests now within limits.,Sarah Johnson,1/2/2024,1/4/2024
+4027,TransFlow,TransFlow - Payment gateway integration timed out,Network issue with external gateway endpoint.,Re-routed traffic. Payment gateway call succeeding.,Mark Davis,1/3/2024,1/5/2024
+4028,TransFlow,TransFlow - Order cancellation workflow stuck in queued state,Workflow engine lost reference to cancellation event.,Refreshed event link. Workflow completed.,Emily Brown,1/4/2024,1/6/2024
+4029,TransFlow,TransFlow - High CPU usage during monthly sales reconciliation,Identified inefficient SQL queries in reconciliation process.,Optimized queries. CPU usage stabilized.,Tom Wilson,1/5/2024,1/7/2024
+4030,TransFlow,TransFlow - Error 401 when calling internal microservice,Service token expired. Microservice required new token-based auth.,Renewed token. Service call succeeded.,Linda Miller,1/6/2024,1/8/2024
+4031,TransFlow,TransFlow - Database migration script failing in staging,Syntax error in ALTER TABLE statement.,Corrected syntax. Migration script executed successfully.,David Lee,1/7/2024,1/9/2024
+4032,TransFlow,TransFlow - Session data lost after server restart,Session state was stored in local memory instead of distributed cache.,Configured distributed cache. Session data persists across restarts.,Karen Young,1/8/2024,1/10/2024
+4033,TransFlow,TransFlow - Reporting mismatch in daily revenue totals,Found rounding issue in currency calculations.,Standardized rounding method. Reports now match revenue logs.,Daniel Wright,1/9/2024,1/11/2024
+4034,TransFlow,TransFlow - Delayed email notifications for shipped orders,Email job queued behind large marketing campaign.,Prioritized shipping notifications. Emails sent promptly.,Susan Hall,1/10/2024,1/12/2024
+4035,TransFlow,TransFlow - Advanced search returning no results for partial queries,Wildcard indexing not enabled for partial matches.,Enabled wildcard search. Partial queries now return results.,John Smith,1/1/2024,1/3/2024
+4036,TransFlow,TransFlow - Customer data import job stuck waiting for file,File path changed without updating job config.,Updated file path. Job completes without waiting.,Sarah Johnson,1/2/2024,1/4/2024
+4037,TransFlow,TransFlow - Frequent logout from admin console,Authentication token refresh not triggered automatically.,Implemented auto-refresh logic. Admin sessions remain active.,Mark Davis,1/3/2024,1/5/2024
+4038,TransFlow,TransFlow - Conflict in discount application logic,Overlapping discount rules caused negative pricing.,Added priority rules. Discount logic now consistent.,Emily Brown,1/4/2024,1/6/2024
+4039,TransFlow,TransFlow - Load balancer not distributing traffic evenly,"Sticky sessions enabled, forcing requests to one node.",Disabled sticky sessions. Traffic now evenly distributed.,Tom Wilson,1/5/2024,1/7/2024
+4040,TransFlow,TransFlow - SSL certificate expired on checkout page,Certificate not renewed before expiry date.,Installed updated certificate. Secure checkout restored.,Linda Miller,1/6/2024,1/8/2024
+4041,TransFlow,TransFlow - Partial refunds not processed in batch job,Mismatch in partial refund function parameters.,Corrected parameters. Partial refunds processed successfully.,David Lee,1/7/2024,1/9/2024
+4042,TransFlow,TransFlow - Data corruption in audit log table,Audit script writing malformed JSON entries.,Fixed script. Repaired corrupted rows from backup.,Karen Young,1/8/2024,1/10/2024
+4043,TransFlow,TransFlow - Multiple incomplete orders after payment failure,No automatic cleanup triggered post-failure.,Added cleanup routine. Incomplete orders removed.,Daniel Wright,1/9/2024,1/11/2024
+4044,TransFlow,TransFlow - Admin reports incorrectly combining historical data,Report query joined tables on outdated schema.,Updated joins to reflect current schema. Reports corrected.,Susan Hall,1/10/2024,1/12/2024
